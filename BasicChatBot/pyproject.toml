@@ -1,0 +1,38 @@
+[project]
+name = "basicchatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.16.0",
+    "ipykernel>=7.4.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.5",
+    "langchain-tavily>=0.2.18",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.24",
+    "langgraph-cli[inmem]>=0.4.44",
+    "langsmith>=0.16.3",
+    "llama-index>=0.14.26",
+    "llama-index-core>=0.14.26",
+    "llama-index-readers-file>=0.8.0",
+    "openai>=3.60.0",
+    "pymupdf>=2.2",
+    "pypdf>=6.21.4",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "smolagents>=1.26.0",
+    "typesense>=2.2.0",
+]
+
+[project.scripts]
+basicchatbot = "basicchatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

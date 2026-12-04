@@ -1,0 +1,24 @@
+[     245ms] [ERROR] Mixed Content: The page at 'https://blazedemo.com/' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js'. This request has been blocked; the content must be served over HTTPS. @ https://blazedemo.com/:0
+[     317ms] TypeError: a is not a function
+    at https://blazedemo.com/assets/bootstrap.min.js:7:14
+    at https://blazedemo.com/assets/bootstrap.min.js:7:339
+[     319ms] ReferenceError: jQuery is not defined
+    at https://blazedemo.com/assets/bootstrap-table.js:1126:3
+[    4041ms] [ERROR] Mixed Content: The page at 'https://blazedemo.com/reserve.php' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js'. This request has been blocked; the content must be served over HTTPS. @ https://blazedemo.com/reserve.php:0
+[    4071ms] TypeError: a is not a function
+    at https://blazedemo.com/assets/bootstrap.min.js:7:14
+    at https://blazedemo.com/assets/bootstrap.min.js:7:339
+[    4072ms] ReferenceError: jQuery is not defined
+    at https://blazedemo.com/assets/bootstrap-table.js:1126:3
+[    7753ms] [ERROR] Mixed Content: The page at 'https://blazedemo.com/purchase.php' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js'. This request has been blocked; the content must be served over HTTPS. @ https://blazedemo.com/purchase.php:0
+[    7760ms] TypeError: a is not a function
+    at https://blazedemo.com/assets/bootstrap.min.js:7:14
+    at https://blazedemo.com/assets/bootstrap.min.js:7:339
+[    7760ms] ReferenceError: jQuery is not defined
+    at https://blazedemo.com/assets/bootstrap-table.js:1126:3
+[   23943ms] [ERROR] Mixed Content: The page at 'https://blazedemo.com/confirmation.php' was loaded over HTTPS, but requested an insecure script 'http://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js'. This request has been blocked; the content must be served over HTTPS. @ https://blazedemo.com/confirmation.php:0
+[   23947ms] TypeError: a is not a function
+    at https://blazedemo.com/assets/bootstrap.min.js:7:14
+    at https://blazedemo.com/assets/bootstrap.min.js:7:339
+[   23947ms] ReferenceError: jQuery is not defined
+    at https://blazedemo.com/assets/bootstrap-table.js:1126:3

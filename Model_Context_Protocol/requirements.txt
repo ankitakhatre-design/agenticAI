@@ -1,0 +1,4 @@
+mcp
+FastMCP
+typer
+mcp[cli]

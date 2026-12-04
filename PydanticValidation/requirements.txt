@@ -1,0 +1,8 @@
+pydantic
+browser_use
+python-dotenv
+smolagents[litellm]
+openai
+cohere
+ddgs
+pydantic[email]

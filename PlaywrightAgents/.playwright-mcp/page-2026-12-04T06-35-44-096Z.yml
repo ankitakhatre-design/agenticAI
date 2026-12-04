@@ -1,0 +1,36 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e4]:
+    - link "Travel The World" [ref=f3e5] [cursor=pointer]:
+      - /url: index.php
+    - link "home" [ref=f3e6] [cursor=pointer]:
+      - /url: home
+  - generic [ref=f3e8]:
+    - heading "Thank you for your purchase today!" [level=1] [ref=f3e9]
+    - table [ref=f3e10]:
+      - rowgroup [ref=f3e11]:
+        - row [ref=f3e12]:
+          - columnheader [ref=f3e13]
+          - columnheader [ref=f3e14]
+      - rowgroup [ref=f3e15]:
+        - row [ref=f3e16]:
+          - cell "Id" [ref=f3e17]
+          - cell "1796366143717" [ref=f3e18]
+        - row [ref=f3e19]:
+          - cell "Status" [ref=f3e20]
+          - cell "PendingCapture" [ref=f3e21]
+        - row [ref=f3e22]:
+          - cell "Amount" [ref=f3e23]
+          - cell "555 USD" [ref=f3e24]
+        - row [ref=f3e25]:
+          - cell "Card Number" [ref=f3e26]
+          - cell "xxxxxxxxxxxx1111" [ref=f3e27]
+        - row [ref=f3e28]:
+          - cell "Expiration" [ref=f3e29]
+          - cell "11 /2018" [ref=f3e30]
+        - row [ref=f3e31]:
+          - cell "Auth Code" [ref=f3e32]
+          - cell "888888" [ref=f3e33]
+        - row [ref=f3e34]:
+          - cell "Date" [ref=f3e35]
+          - cell "Fri, 04 Dec 2026 06:35:43 +0000" [ref=f3e36]
+    - generic [ref=f3e37]: "{ \"id\": \"1796366143717\", \"status\": \"PendingCapture\", \"amount\": \"555\", \"currency\": \"USD\", \"authCode\": \"888888\", \"payment\": { \"cardNumber\": \"xxxxxxxxxxxx1111\", \"cardExpirationMonth\": \"11\", \"cardExpirationYear\": \"2018\" }, \"_links\": { \"self\": { \"href\": \"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1796366143717\", \"method\": \"GET\" }, \"capture\": [ { \"href\": \"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1796366143717\\/captures\", \"method\": \"POST\" } ], \"reversal\": [ { \"href\": \"https=>\\/\\/sandbox.api.visa.com\\/cybersource\\/payments\\/v1\\/authorizations\\/1796366143717\\/reversals\", \"method\": \"POST\" } ] } }"
